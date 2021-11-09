@@ -1,1 +1,1 @@
-Welcome to the GSHS-Server-Intro wiki!
+경기과학고등학교의 연구용/텍협회 서버를 관리하는 리눅스 사용자협회입니다.
